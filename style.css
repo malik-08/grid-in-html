@@ -1,0 +1,50 @@
+/* Base Container Styles */
+body {
+    background-color: #E36482; /* Background color from image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.grid-container {
+    display: grid;
+    width: 90vw;
+    max-width: 800px;
+    height: 80vh;
+    
+    /* Define a 4-column, multi-row grid */
+    grid-template-columns: 1.5fr 1fr 0.8fr 0.8fr;
+    grid-template-rows: 1fr 1fr 2fr;
+    gap: 15px; /* Spacing between blocks */
+}
+
+/* Individual Block Mapping */
+.item {
+    background-color: #f9e3e8; /* Light grey/purple from image */
+    border-radius: 4px;
+}
+
+/* Top Left Large Block */
+.item-large {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+}
+
+/* Top Right Stacked Blocks */
+.item-small-top {
+    grid-column: 3 / 5;
+    grid-row: 1 / 2;
+}
+
+.item-small-bottom {
+    grid-column: 3 / 5;
+    grid-row: 2 / 3;
+}
+
+/* Bottom Four Columns */
+.item-col-1 { grid-column: 1 / 2; grid-row: 3 / 4; }
+.item-col-2 { grid-column: 2 / 3; grid-row: 3 / 4; }
+.item-col-3 { grid-column: 3 / 4; grid-row: 3 / 4; }
+.item-col-4 { grid-column: 4 / 5; grid-row: 3 / 4; }
